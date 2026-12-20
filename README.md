@@ -2,6 +2,10 @@
 
 # voxcpm2-turkce-ses-tasarimi
 
+<img src=".github/kapak.png" alt="Fork of the original project by alexturkey: describe a voice in words, then read text with it" width="100%">
+
+> **This is a fork.** The project was made by [alexturkey](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) and its contributors. I keep a copy here because I use it; the only changes are this note and the cover picture. For downloads, questions and stars, please go to the original.
+
 > **Using an AI coding agent (Codex, Claude Code, Gemini, Cursor)?** Give it this one sentence: "Read `AGENTS_HIZLI.md` to the end, run `scripts\tani.ps1` first, keep your progress in `DURUM.md`, and ask me before you delete or move anything, change system Python or PATH, or lower a quality setting." The agent will diagnose this PC, write a checklist and ask you at every decision.
 
 **Turkish voice design with VoxCPM2 on a 4 GB GPU.** Describe a voice in English, let the model create it, pick the

@@ -2,6 +2,10 @@
 
 # voxcpm2-turkce-ses-tasarimi
 
+<img src=".github/kapak.png" alt="alexturkey'in projesinin çatalı: sesi kelimelerle tarif et, sonra metni o sesle okut" width="100%">
+
+> **Bu depo bir çatal.** Projeyi [alexturkey](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi) ve katkıda bulunanlar yaptı. Kullandığım için burada bir kopyasını tutuyorum; tek fark bu not ve kapak görseli. İndirme, soru ve yıldız için lütfen asıl depoya git.
+
 > **Yapay zeka ajanı (Codex, Claude Code, Gemini, Cursor) mı kullanıyorsunuz?** Ona şu cümleyi verin: "`AGENTS_HIZLI.md` dosyasını sonuna kadar oku, önce `scripts\tani.ps1` çalıştır, ilerlemeni `DURUM.md` dosyasında tut; bir şeyi silmeden ya da taşımadan, sistem Python'unu ya da PATH'i değiştirmeden veya kalite ayarını düşürmeden önce bana sor." Ajan bu bilgisayarı teşhis eder, kontrol listesi yazar ve her kararda size sorar.
 
 **4 GB ekran kartında VoxCPM2 ile Türkçe ses tasarımı.** Sesi İngilizce tarif edin, model yaratsın, beğendiğiniz çeşidi
